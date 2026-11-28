@@ -51732,6 +51732,15 @@
         "Klasifikasi_Manual": "Positive"
     },
     {
+        "Tanggal": "2026-11-28",
+        "Waktu": "14:58:37",
+        "Pengirim": 1411888437409510,
+        "Isi Pesan": "Baik, terima kasih",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Positive"
+    },
+    {
         "Tanggal": "2026-07-07",
         "Jam": "22:08:59",
         "Nama": "open_your_eyes88",
@@ -61819,6 +61828,26 @@
         "Kategori": "Lain-lain",
         "Topik Unik": "Keluhan Umum",
         "Klasifikasi_Manual": "Positive",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-11-28",
+        "Jam": "19:16:17",
+        "Nama": "kangaseprovi",
+        "Isi Pesan": "Mohon maaf mulu..kemarin2 kemana aja, giliran perbaikan hampir tiap km sekaligus...udah gitu banyak yg dibiarin gitu aja, ga ada yg kerja..",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-11-28",
+        "Jam": "19:16:42",
+        "Nama": "kangaseprovi",
+        "Isi Pesan": "Mohon maaf mulu..kemarin2 kemana aja, giliran perbaikan hampir tiap km sekaligus...udah gitu banyak yg dibiarin gitu aja, ga ada yg kerja..",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral",
         "post_id": "No Post ID"
     }
 ]
