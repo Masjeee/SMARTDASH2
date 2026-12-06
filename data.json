@@ -52380,6 +52380,15 @@
         "Klasifikasi_Manual": "Negative"
     },
     {
+        "Tanggal": "2026-12-06",
+        "Waktu": "13:31:17",
+        "Pengirim": 1129106699892852,
+        "Isi Pesan": "Info cctv tol tamer dong trutama km 74-75 kok ga bsa di akses",
+        "Kategori": "Struk Digital",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral"
+    },
+    {
         "Tanggal": "2026-07-07",
         "Jam": "22:08:59",
         "Nama": "open_your_eyes88",
@@ -62667,6 +62676,26 @@
         "Kategori": "Lain-lain",
         "Topik Unik": "Keluhan Umum",
         "Klasifikasi_Manual": "Neutral",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-12-06",
+        "Jam": "14:37:25",
+        "Nama": "hendrasuryana8",
+        "Isi Pesan": "Keluar tol cikupa gerbangnya mati 1 segera perbaiki macet parah",
+        "Kategori": "Lalu Lintas",
+        "Topik Unik": "Kepadatan Lalin",
+        "Klasifikasi_Manual": "Negative",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-12-06",
+        "Jam": "14:38:32",
+        "Nama": "astratoltamer",
+        "Isi Pesan": "@hendrasuryana8 Hallo kak terimakasih atas informasinya serta mohon maaf atas apa yang kaka alami 🙏🏽✨ kami informasikan ke tim terkait ya kak 🙏🏽✨",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Positive",
         "post_id": "No Post ID"
     }
 ]
