@@ -53478,6 +53478,51 @@
         "Klasifikasi_Manual": "Negative"
     },
     {
+        "Tanggal": "2026-12-21",
+        "Waktu": "11:36:46",
+        "Pengirim": 2621075738382896,
+        "Isi Pesan": "Kenapa struk saya di website ada yang tidak terbaca?",
+        "Kategori": "Struk Digital",
+        "Topik Unik": "Struk Digital",
+        "Klasifikasi_Manual": "Negative"
+    },
+    {
+        "Tanggal": "2026-12-21",
+        "Waktu": "11:36:48",
+        "Pengirim": 17841405743761542,
+        "Isi Pesan": "Halo Sahabat Astra Infra,\n\nTerima kasih telah menghubungi kami. Mohon berikan informasi berikut untuk pengecekan lebih lanjut:\n\n\n1. Nomor Uang Elektronik (UE) yang digunakan\n2. Gerbang Masuk \n3. Gerbang Keluar \n4. Tanggal perjalanan",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Positive"
+    },
+    {
+        "Tanggal": "2026-12-21",
+        "Waktu": "11:37:30",
+        "Pengirim": 2621075738382896,
+        "Isi Pesan": "Mohon bantuannya mengenai struk online saya yang tidak keluar, adapun rinciannya sebagai berikut:\nTanggal Transaksi : [18 Desember 2026]\nNomor Kartu : [6032 9860 7659 9686]\nGerbang Masuk : [Cilegon Barat]\nGerbang Keluar : [Balaraja Barat]",
+        "Kategori": "Lalu Lintas",
+        "Topik Unik": "Struk Digital",
+        "Klasifikasi_Manual": "Negative"
+    },
+    {
+        "Tanggal": "2026-12-21",
+        "Waktu": "19:55:29",
+        "Pengirim": 1654694445836926,
+        "Isi Pesan": "Tolong ya, haei ini di ruas 80 Tamer masih banyak tol tambang, ini gimana sih yg patroli, udah sampe lajur kanan penuh semua. baru juga jam 8",
+        "Kategori": "Lalu Lintas",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Negative"
+    },
+    {
+        "Tanggal": "2026-12-21",
+        "Waktu": "19:55:32",
+        "Pengirim": 17841405743761542,
+        "Isi Pesan": "Hi, thanks for contacting us. We've received your message and appreciate you getting in touch.",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Positive"
+    },
+    {
         "Tanggal": "2026-07-07",
         "Jam": "22:08:59",
         "Nama": "open_your_eyes88",
@@ -64085,6 +64130,16 @@
         "Kategori": "Lain-lain",
         "Topik Unik": "Keluhan Umum",
         "Klasifikasi_Manual": "Neutral",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-12-21",
+        "Jam": "20:41:48",
+        "Nama": "bayu.p.rusli",
+        "Isi Pesan": "Perasaan dari pagi kontainer sama truk tanah masih sliweran kak",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Negative",
         "post_id": "No Post ID"
     }
 ]
