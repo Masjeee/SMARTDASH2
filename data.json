@@ -53892,6 +53892,24 @@
         "Klasifikasi_Manual": "Positive"
     },
     {
+        "Tanggal": "2026-12-23",
+        "Waktu": "20:37:58",
+        "Pengirim": 1205490078688437,
+        "Isi Pesan": "Kakak Diniii",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral"
+    },
+    {
+        "Tanggal": "2026-12-24",
+        "Waktu": "02:32:45",
+        "Pengirim": 2904648563251760,
+        "Isi Pesan": "Diniiii",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral"
+    },
+    {
         "Tanggal": "2026-07-07",
         "Jam": "22:08:59",
         "Nama": "open_your_eyes88",
@@ -64659,6 +64677,16 @@
         "Kategori": "Lalu Lintas",
         "Topik Unik": "Keluhan Umum",
         "Klasifikasi_Manual": "Negative",
+        "post_id": "No Post ID"
+    },
+    {
+        "Tanggal": "2026-12-24",
+        "Jam": "00:35:20",
+        "Nama": "rararatgus",
+        "Isi Pesan": "Is it open to fresh graduates?🙏🏻",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Neutral",
         "post_id": "No Post ID"
     }
 ]
