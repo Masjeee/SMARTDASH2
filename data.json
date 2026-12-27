@@ -54054,6 +54054,33 @@
         "Klasifikasi_Manual": "Positive"
     },
     {
+        "Tanggal": "2026-12-27",
+        "Waktu": "15:41:49",
+        "Pengirim": 1941246477287342,
+        "Isi Pesan": "Halo, tadi sy naik mobil Proton Exora dari gerbang tol Balaraja Timur dan keluar gerbang tol Cilegon Barat, saldo e-toll terpotong Rp 81.000",
+        "Kategori": "Lalu Lintas",
+        "Topik Unik": "Uang Elektronik",
+        "Klasifikasi_Manual": "Negative"
+    },
+    {
+        "Tanggal": "2026-12-27",
+        "Waktu": "15:41:52",
+        "Pengirim": 17841405743761542,
+        "Isi Pesan": "Hi, thanks for contacting us. We've received your message and appreciate you getting in touch.",
+        "Kategori": "Lain-lain",
+        "Topik Unik": "Keluhan Umum",
+        "Klasifikasi_Manual": "Positive"
+    },
+    {
+        "Tanggal": "2026-12-27",
+        "Waktu": "15:42:14",
+        "Pengirim": 1941246477287342,
+        "Isi Pesan": "Tapi tadi sy tidak pencet tombol cetak struk",
+        "Kategori": "Lalu Lintas",
+        "Topik Unik": "Struk Digital",
+        "Klasifikasi_Manual": "Negative"
+    },
+    {
         "Tanggal": "2026-07-07",
         "Jam": "22:08:59",
         "Nama": "open_your_eyes88",
